@@ -22,11 +22,10 @@ function getCategories(){
     fetch(CATEGORIES_URL)
     .then(response => response.json())
     .then(data =>{
-        let options = '';
+        let options = '<option value="" selected>Elige una categoría</option>';
         data.forEach(element => {
             options += `<option value="${element}">${element}</option>`      
         });
-        //Insertar la categoría cargada dentro del selection
         SELECTION.innerHTML = options;
     }).catch(error=> {
         showToast('Error: No se han podido cargar las categorías', 'danger')

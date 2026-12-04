@@ -42,21 +42,47 @@ section{
 }
 
 .btn-primary{
-  --bs-btn-color: #212529;
-  --bs-btn-bg: #FFE600;
-  --bs-btn-border-color: #FFE600;
-
+    /*Se sobreescriben los colores de los botones de bootstrap*/
   --bs-btn-hover-color: #212529;
-  --bs-btn-hover-bg: #e6cf00;
-  --bs-btn-hover-border-color: #e6cf00;
+  --bs-btn-hover-bg: #FFE600;
+  --bs-btn-hover-border-color: #FFE600;
 
   --bs-btn-active-color: #212529;
-  --bs-btn-active-bg: #ccb800;
-  --bs-btn-active-border-color: #ccb800;
+  --bs-btn-active-bg: #FFE600;
+  --bs-btn-active-border-color: #FFE600;
+
+  background-color: #FFE600;
+  color: #000000;
+  font-weight: 900;
+  text-transform: uppercase;
+  border: 3px solid #000000;
+  border-radius: 0px;
+  padding: 12px 24px;
+  cursor: pointer;
+  /* Sombra dura sin desenfoque */
+  box-shadow: 5px 5px 0px #000000; 
+  transition: all 0.1s ease;
 }
 
-select{
-    margin-bottom: 1rem;
+.btn-primary:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0px #000000;
+}
+
+.btn-primary:active {
+  transform: translate(3px, 3px);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.nav-link{
+    font-weight: 800;
+    text-transform: uppercase;
+    border-radius: 0px;
+}
+
+.tab-content{
+    width: 50%;
+    margin: 0 auto;
 }
 
 .div-get-joke{
@@ -66,11 +92,13 @@ select{
 #choose-category{
     text-align: center;
     border-color: #ccb800;
+    width: 50%;
+    margin: 0 auto 1rem;
 }
 
 #choose-category:focus {
-  border-color: #FFE600;
-  box-shadow: 0 0 0 0.25rem rgba(255, 230, 0, 0.25);
+    border-color: #FFE600;
+    box-shadow: 0 0 0 0.25rem rgba(255, 230, 0, 0.25);
 }
 
 .empty-tab-p{
@@ -88,7 +116,6 @@ select{
 }
 
 .joke-text{
-    color: #ccb800;
     font-size: 1.2rem;
     text-align: center;
 }
@@ -108,6 +135,26 @@ footer{
     border-top: solid 1px #495057;
     line-height: 4rem;
 }
+
+@media (max-width: 768px) {
+    h1{
+        font-size: 2rem;
+    }
+   
+    .joke-buttons > button{
+        font-size: 1.2rem;
+    }
+    
+    .joke-buttons .action-label {
+        display: none;
+    }
+
+    .tab-content{
+        width: 70%;
+        margin: 0 auto;
+    }
+}
+
 
 @media (max-width: 414px) {
     #myTab {
@@ -136,18 +183,13 @@ footer{
     #myTab .nav-link.active:focus {
         color: #FFE600;
     }
-}
 
-@media (max-width: 767.98px) {
-    h1{
-        font-size: 2rem;
+    #choose-category{
+        width: 70%;
     }
-   
-    .joke-buttons > button{
-        font-size: 1.2rem;
-    }
-    
-    .joke-buttons .action-label {
-        display: none;
+
+    .tab-content{
+        width: 100%;
+        margin: 0 auto;
     }
 }
