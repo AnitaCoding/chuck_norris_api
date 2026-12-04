@@ -37,47 +37,59 @@ section{
 
 .nav-link{
     padding: .5rem .75rem;
-    color: #dee2e6;
-    --bs-nav-tabs-link-active-color: #FFE600;
+    color: var(--color-text-secondary);
+    --bs-nav-tabs-link-active-color: var(--color-accent);
 }
 
 .btn-primary{
-    /*Se sobreescriben los colores de los botones de bootstrap*/
-  --bs-btn-hover-color: #212529;
-  --bs-btn-hover-bg: #FFE600;
-  --bs-btn-hover-border-color: #FFE600;
+        /*Se sobreescriben los colores de los botones de bootstrap*/
+    --bs-btn-hover-color: var(--color-on-accent);
+    --bs-btn-hover-bg: var(--color-accent);
+    --bs-btn-hover-border-color: var(--color-accent);
 
-  --bs-btn-active-color: #212529;
-  --bs-btn-active-bg: #FFE600;
-  --bs-btn-active-border-color: #FFE600;
+    --bs-btn-active-color: var(--color-on-accent);
+    --bs-btn-active-bg: var(--color-accent);
+    --bs-btn-active-border-color: var(--color-accent);
 
-  background-color: #FFE600;
-  color: #000000;
-  font-weight: 900;
-  text-transform: uppercase;
-  border: 3px solid #000000;
-  border-radius: 0px;
-  padding: 12px 24px;
-  cursor: pointer;
-  /* Sombra dura sin desenfoque */
-  box-shadow: 5px 5px 0px #000000; 
-  transition: all 0.1s ease;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 900;
+    text-transform: uppercase;
+    border: 3px solid var(--color-black);
+    border-radius: 0px;
+    padding: 0.75rem 1.5rem;
+    cursor: pointer;
+    /* Sombra dura sin desenfoque */
+    box-shadow: 5px 5px 0px var(--color-black); 
+    transition: all 0.1s ease;
 }
 
 .btn-primary:hover {
-  transform: translate(-2px, -2px);
-  box-shadow: 7px 7px 0px #000000;
+    transform: translate(-2px, -2px);
+    box-shadow: 7px 7px 0px var(--color-black);
 }
 
 .btn-primary:active {
-  transform: translate(3px, 3px);
-  box-shadow: 2px 2px 0px #000000;
+    transform: translate(3px, 3px);
+    box-shadow: 2px 2px 0px var(--color-black);
 }
 
 .nav-link{
     font-weight: 800;
     text-transform: uppercase;
     border-radius: 0px;
+}
+
+/*Dos reglas para que los navlink no cambien de color al arrastrar en tabs.*/
+#myTab .nav-link:hover,
+#myTab .nav-link:focus {
+    color: var(--color-text-secondary);
+}
+
+#myTab .nav-link.active,
+#myTab .nav-link.active:hover,
+#myTab .nav-link.active:focus {
+    color: var(--color-accent);
 }
 
 .tab-content{
@@ -91,20 +103,20 @@ section{
 
 #choose-category{
     text-align: center;
-    border-color: #ccb800;
+    border-color: var(--color-accent-dark);
     width: 50%;
     margin: 0 auto 1rem;
 }
 
 #choose-category:focus {
-    border-color: #FFE600;
-    box-shadow: 0 0 0 0.25rem rgba(255, 230, 0, 0.25);
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 0.25rem var(--color-focus-ring);
 }
 
 .empty-tab-p{
     padding-top: 2rem;
     font-size: 1.2rem;
-    color: #ccb800;
+    color: var(--color-accent-dark);
 }
 
 .div-joke, .joke-card{
@@ -112,7 +124,7 @@ section{
 }
 
 .joke-card{ 
-    border-bottom: 1px solid #495057;
+    border-bottom: 1px solid var(--color-border-subtle);
 }
 
 .joke-text{
@@ -132,7 +144,7 @@ section{
 footer{
     text-align: center;
     height: 4rem;
-    border-top: solid 1px #495057;
+    border-top: solid 1px var(--color-border-subtle);
     line-height: 4rem;
 }
 
@@ -170,18 +182,6 @@ footer{
 
     #myTab .nav-link {
         white-space: nowrap;
-    }
-
-    /*Dos reglas para que los navlink no cambien de color al arrastrar en tabs.*/
-    #myTab .nav-link:hover,
-    #myTab .nav-link:focus {
-        color: #dee2e6;
-    }
-
-    #myTab .nav-link.active,
-    #myTab .nav-link.active:hover,
-    #myTab .nav-link.active:focus {
-        color: #FFE600;
     }
 
     #choose-category{
